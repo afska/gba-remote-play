@@ -4,4 +4,4 @@
 
 DATA_IWRAM State state;
 DATA_IWRAM Config config;
-DATA_EWRAM u8 compressedPixels[MAX_PIXELS_SIZE];
+DATA_EWRAM u8 compressedPixels[MAX_PIXELS_SIZE * PACKET_SIZE];

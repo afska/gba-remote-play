@@ -17,6 +17,6 @@ typedef struct {
 } State;
 
 extern State state;
-extern u8 compressedPixels[MAX_PIXELS_SIZE];
+extern u8 compressedPixels[MAX_PIXELS_SIZE * PACKET_SIZE];
 
 #endif  // STATE_H
